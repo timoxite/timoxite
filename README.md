@@ -14,7 +14,7 @@ Developer working across software, hardware & networking, Windows Server, and Li
 
 ### Focus
 
-<table>
+<table width="100%">
   <tr>
     <td width="50%" valign="top">
       <strong>Development</strong><br />
@@ -28,34 +28,69 @@ Developer working across software, hardware & networking, Windows Server, and Li
   <tr>
     <td width="50%" valign="top">
       <strong>Infrastructure &amp; Admin</strong><br />
-      <sub>Linux Administration · Windows Server · Cloudflare · Docker · GitHub Actions</sub>
+      <sub>Linux Administration · Windows Server · Cloudflare · Docker · Nginx · GitHub Actions</sub>
     </td>
     <td width="50%" valign="top">
       <strong>Hardware &amp; Networking</strong><br />
-      <sub>Hardware Diagnostics · TCP/IP · DNS · Routing · Firewalls</sub>
+      <sub>Hardware Diagnostics · TCP/IP · DNS · Routing · Firewalls · Server Setup</sub>
     </td>
   </tr>
 </table>
 
 ### What I work on
 
-- **Web & backend services** — APIs, dashboards, auth systems, and database-driven apps
-- **Discord bots & automation** — reliable bots, tooling, and background workflows
-- **Server administration** — deploying, hardening, and maintaining Linux & Windows Server boxes
-- **Hardware & networks** — diagnostics, routing, DNS, firewalls, and local lab setups
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Web &amp; Backend</strong><br />
+      <sub>APIs, dashboards, auth systems, and database-driven apps</sub>
+    </td>
+    <td width="50%" valign="top">
+      <strong>Discord Bots &amp; Automation</strong><br />
+      <sub>Reliable bots, internal tooling, and background workflows</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Server Administration</strong><br />
+      <sub>Deploying, hardening, and maintaining Linux &amp; Windows Server hosts</sub>
+    </td>
+    <td width="50%" valign="top">
+      <strong>Hardware &amp; Networks</strong><br />
+      <sub>Diagnostics, routing, DNS, firewalls, and local lab environments</sub>
+    </td>
+  </tr>
+</table>
 
 ### Tools I use
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,express,py,fastapi,go,rust,java,cpp,postgres,mongodb,redis,sqlite,cloudflare,docker,linux,windows,bash,git,github,githubactions&perline=12&theme=dark" alt="Tools I use" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,html,css,nodejs,express,py,fastapi,go,rust,java,cpp,postgres,mongodb,redis,sqlite,cloudflare,docker,nginx,linux,windows,bash,powershell,git,github,githubactions,vscode&perline=15&theme=dark" alt="Tools I use" width="100%" />
 </p>
 
 ### Selected
 
-| Project | Description | Link |
-| :--- | :--- | :--- |
-| **Oxyra** | Discord bot built and maintained end to end | [oxyra.bond](https://oxyra.bond) |
-| **Portfolio** | Personal website and overview of my work | [timoxite.bond](https://www.timoxite.bond) |
+<table width="100%">
+  <thead>
+    <tr>
+      <th align="left" width="20%">Project</th>
+      <th align="left" width="58%">Description</th>
+      <th align="left" width="22%">Link</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Oxyra</strong></td>
+      <td>Discord bot built and maintained end to end</td>
+      <td><a href="https://oxyra.bond">oxyra.bond</a></td>
+    </tr>
+    <tr>
+      <td><strong>Portfolio</strong></td>
+      <td>Personal website and overview of my work</td>
+      <td><a href="https://www.timoxite.bond">timoxite.bond</a></td>
+    </tr>
+  </tbody>
+</table>
 
 ### Activity
 
