@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="./assets/banner-animated.svg" alt="timoxite" width="100%" />
+  <img src="./assets/banner-wire.svg" alt="timoxite" width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://www.timoxite.bond"><img src="https://img.shields.io/badge/PORTFOLIO-timoxite.bond-16181d?style=flat-square&labelColor=272b33&color=4b5563" alt="Portfolio" /></a>
-  <a href="https://oxyra.bond"><img src="https://img.shields.io/badge/DISCORD%20BOT-oxyra.bond-16181d?style=flat-square&labelColor=272b33&color=4b5563" alt="Oxyra Bot" /></a>
-  <a href="https://github.com/timoxite"><img src="https://img.shields.io/badge/GITHUB-@timoxite-16181d?style=flat-square&labelColor=272b33&color=374151" alt="GitHub" /></a>
+  <a href="https://www.timoxite.bond"><img src="https://img.shields.io/badge/PORTFOLIO-timoxite.bond-060606?style=flat-square&labelColor=171717&color=404040" alt="Portfolio" /></a>
+  <a href="https://oxyra.bond"><img src="https://img.shields.io/badge/DISCORD%20BOT-oxyra.bond-060606?style=flat-square&labelColor=171717&color=404040" alt="Oxyra Bot" /></a>
+  <a href="https://github.com/timoxite"><img src="https://img.shields.io/badge/GITHUB-@timoxite-060606?style=flat-square&labelColor=171717&color=262626" alt="GitHub" /></a>
 </p>
 
 <br />
@@ -14,18 +14,12 @@ Developer working across software, hardware & networking, Windows Server, and Li
 
 Creator of the Discord bot **[oxyra.bond](https://oxyra.bond)**. Most of my day-to-day code and infrastructure configs live in private repositories.
 
-### Focus
+### Disciplines
 
 The core areas I spend most of my time in—writing software, managing servers, and keeping hardware and networks running reliably.
 
 <p align="center">
-  <img src="./assets/focus-cards.svg" alt="Focus areas" width="100%" />
-</p>
-
-### What I work on
-
-<p align="center">
-  <img src="./assets/work-cards.svg" alt="What I work on" width="100%" />
+  <img src="./assets/disciplines-grid.svg" alt="Core disciplines" width="100%" />
 </p>
 
 ### Tools I use
@@ -41,8 +35,8 @@ Mostly TypeScript/Node.js and Python on the software side, paired with PostgreSQ
 A couple of public projects you can check out directly.
 
 <p align="center">
-  <a href="https://oxyra.bond"><img src="./assets/card-oxyra.svg" alt="Oxyra Discord bot" width="49%" /></a>
-  <a href="https://www.timoxite.bond"><img src="./assets/card-portfolio.svg" alt="timoxite portfolio" width="49%" /></a>
+  <a href="https://oxyra.bond"><img src="./assets/card-oxyra-v2.svg" alt="Oxyra Discord bot" width="49%" /></a>
+  <a href="https://www.timoxite.bond"><img src="./assets/card-portfolio-v2.svg" alt="timoxite portfolio" width="49%" /></a>
 </p>
 
 <br />
