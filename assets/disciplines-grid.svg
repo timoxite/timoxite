@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="444" viewBox="0 0 880 444" fill="none">
+  <defs>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+
+      /* Networking globe orbits */
+      .net-r1 { transform-origin: 141px 88px; animation: spin 10s linear infinite; }
+      .net-r2 { transform-origin: 141px 88px; animation: spin-rev 13s linear infinite; }
+      .net-dot { animation: pulse 2.2s ease-in-out infinite; }
+      @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @keyframes spin-rev { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+      @keyframes pulse { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
+
+      /* Developer stacked planes */
+      .dev-p1 { animation: float1 3.4s ease-in-out infinite; }
+      .dev-p2 { animation: float2 3.4s ease-in-out infinite; }
+      .dev-p3 { animation: float3 3.4s ease-in-out infinite; }
+      @keyframes float1 { 0%, 100% { transform: translateY(0px); stroke: #fafafa; } 50% { transform: translateY(-4px); stroke: #a3a3a3; } }
+      @keyframes float2 { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-1.5px); } }
+      @keyframes float3 { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(2px); } }
+
+      /* Hardware CPU orbit */
+      .cpu-ring { transform-origin: 739px 88px; animation: cpu-spin 9s linear infinite; }
+      .cpu-chip { animation: pulse 3s ease-in-out infinite; }
+      @keyframes cpu-spin { from { transform: rotate(-16deg); } to { transform: rotate(344deg); } }
+
+      /* Windows Server rack LEDs */
+      .led-a { animation: led 1.6s steps(1) infinite; }
+      .led-b { animation: led 2.1s steps(1) 0.5s infinite; }
+      .led-c { animation: led 1.8s steps(1) 1.0s infinite; }
+      .led-d { animation: led 2.4s steps(1) 0.3s infinite; }
+      @keyframes led { 0%, 55% { opacity: 1; } 56%, 100% { opacity: 0.2; } }
+
+      /* Linux floating terminal chips */
+      .term-1 { animation: bob 3.2s ease-in-out infinite; }
+      .term-2 { animation: bob 3.2s ease-in-out 0.9s infinite; }
+      .term-3 { animation: bob 3.2s ease-in-out 1.7s infinite; }
+      @keyframes bob { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-4px); } }
+
+      /* Database stacked rings */
+      .db-1 { animation: db-glow 3s ease-in-out infinite; }
+      .db-2 { animation: db-glow 3s ease-in-out 1s infinite; }
+      .db-3 { animation: db-glow 3s ease-in-out 2s infinite; }
+      @keyframes db-glow { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
+    </style>
+  </defs>
+
+  <!-- ==================== ROW 1 ==================== -->
+
+  <!-- CARD 1: NETWORKING -->
+  <rect x="0.75" y="0.75" width="281" height="214" fill="#060606" stroke="#262626" stroke-width="1.2"/>
+  <g>
+    <circle cx="141" cy="88" r="38" stroke="#525252" stroke-width="1"/>
+    <ellipse cx="141" cy="88" rx="38" ry="16" stroke="#737373" stroke-width="1" class="net-r1"/>
+    <ellipse cx="141" cy="88" rx="16" ry="38" stroke="#525252" stroke-width="1" stroke-dasharray="2 3" class="net-r2"/>
+    <ellipse cx="141" cy="88" rx="38" ry="16" stroke="#a3a3a3" stroke-width="0.9" transform="rotate(52 141 88)" class="net-r2"/>
+    <circle cx="141" cy="88" r="3.5" fill="#fafafa" class="net-dot"/>
+    <circle cx="141" cy="88" r="8" stroke="#737373" stroke-width="0.75" class="net-dot"/>
+  </g>
+  <text x="141" y="166" text-anchor="middle" font-size="13.5" font-weight="800" fill="#fafafa" letter-spacing="1.4" class="sans">NETWORKING</text>
+  <text x="141" y="186" text-anchor="middle" font-size="10.2" fill="#737373" class="sans">Packet routing topology across LAN,</text>
+  <text x="141" y="199" text-anchor="middle" font-size="10.2" fill="#737373" class="sans">WAN, VLAN, DNS &amp; firewall layers.</text>
+
+  <!-- CARD 2: DEVELOPER -->
+  <rect x="299.5" y="0.75" width="281" height="214" fill="#060606" stroke="#262626" stroke-width="1.2"/>
+  <g>
+    <!-- Bottom layer -->
+    <polygon points="440,86 490,104 440,122 390,104" fill="#0a0a0a" stroke="#404040" stroke-width="1" class="dev-p3"/>
+    <text x="440" y="108" text-anchor="middle" font-size="8" fill="#525252" class="mono dev-p3">POSTGRES · REDIS</text>
+    <!-- Middle layer -->
+    <polygon points="440,68 490,86 440,104 390,86" fill="#0a0a0a" stroke="#737373" stroke-width="1" class="dev-p2"/>
+    <text x="440" y="90" text-anchor="middle" font-size="8" fill="#8a8a8a" class="mono dev-p2">NODE · PYTHON · GO</text>
+    <!-- Top layer -->
+    <polygon points="440,50 490,68 440,86 390,68" fill="#0a0a0a" stroke="#e5e5e5" stroke-width="1.2" class="dev-p1"/>
+    <text x="440" y="72" text-anchor="middle" font-size="9" font-weight="600" fill="#fafafa" class="mono dev-p1">&lt;UI /&gt;</text>
+  </g>
+  <text x="440" y="166" text-anchor="middle" font-size="13.5" font-weight="800" fill="#fafafa" letter-spacing="1.4" class="sans">DEVELOPER</text>
+  <text x="440" y="186" text-anchor="middle" font-size="10.2" fill="#737373" class="sans">Layered software architecture from</text>
+  <text x="440" y="199" text-anchor="middle" font-size="10.2" fill="#737373" class="sans">interface down to database engine.</text>
+
+  <!-- CARD 3: HARDWARE -->
+  <rect x="598.25" y="0.75" width="281" height="214" fill="#060606" stroke="#262626" stroke-width="1.2"/>
+  <g>
+    <!-- CPU body -->
+    <rect x="716" y="64" width="46" height="46" fill="#0d0d0d" stroke="#d4d4d8" stroke-width="1.2" transform="rotate(-4 739 87)"/>
+    <text x="739" y="85" text-anchor="middle" font-size="10" font-weight="700" fill="#fafafa" class="mono cpu-chip">CPU</text>
+    <text x="739" y="98" text-anchor="middle" font-size="7.5" fill="#737373" class="mono">x86_64</text>
+    <!-- Orbiting ellipse -->
+    <ellipse cx="739" cy="88" rx="52" ry="17" stroke="#737373" stroke-width="0.9" stroke-dasharray="2 2" transform="rotate(-14 739 88)"/>
+    <g class="cpu-ring">
+      <circle cx="791" cy="88" r="2.8" fill="#fafafa"/>
+    </g>
+  </g>
+  <text x="739" y="166" text-anchor="middle" font-size="13.5" font-weight="800" fill="#fafafa" letter-spacing="1.4" class="sans">HARDWARE</text>
+  <text x="739" y="186" text-anchor="middle" font-size="10.2" fill="#737373" class="sans">Diagnostics, assembly &amp; bare-metal</text>
+  <text x="739" y="199" text-anchor="middle" font-size="10.2" fill="#737373" class="sans">server infrastructure control.</text>
+
+  <!-- ==================== ROW 2 ==================== -->
+
+  <!-- CARD 4: WINDOWS SERVER -->
+  <rect x="0.75" y="229.25" width="281" height="214" fill="#060606" stroke="#262626" stroke-width="1.2"/>
+  <g transform="translate(101, 272)">
+    <!-- 4 stacked server blades -->
+    <polygon points="0,4 78,14 78,26 0,16" fill="#0c0c0c" stroke="#525252" stroke-width="1"/>
+    <circle cx="11" cy="11" r="1.8" fill="#e5e5e5" class="led-a"/>
+    <circle cx="18" cy="12" r="1.8" fill="#737373"/>
+    <line x1="28" y1="13" x2="66" y2="18" stroke="#262626" stroke-width="1"/>
+
+    <polygon points="0,20 78,30 78,42 0,32" fill="#0c0c0c" stroke="#737373" stroke-width="1"/>
+    <circle cx="11" cy="27" r="1.8" fill="#e5e5e5" class="led-b"/>
+    <circle cx="18" cy="28" r="1.8" fill="#a3a3a3" class="led-c"/>
+    <line x1="28" y1="29" x2="66" y2="34" stroke="#262626" stroke-width="1"/>
+
+    <polygon points="0,36 78,46 78,58 0,48" fill="#0c0c0c" stroke="#525252" stroke-width="1"/>
+    <circle cx="11" cy="43" r="1.8" fill="#e5e5e5" class="led-c"/>
+    <circle cx="18" cy="44" r="1.8" fill="#737373"/>
+    <line x1="28" y1="45" x2="66" y2="50" stroke="#262626" stroke-width="1"/>
+
+    <polygon points="0,52 78,62 78,74 0,64" fill="#0c0c0c" stroke="#737373" stroke-width="1"/>
+    <circle cx="11" cy="59" r="1.8" fill="#e5e5e5" class="led-d"/>
+    <circle cx="18" cy="60" r="1.8" fill="#a3a3a3" class="led-a"/>
+    <line x1="28" y1="61" x2="66" y2="66" stroke="#262626" stroke-width="1"/>
+  </g>
+  <text x="141" y="395" text-anchor="middle" font-size="13.5" font-weight="800" fill="#fafafa" letter-spacing="1.4" class="sans">WINDOWS SERVER</text>
+  <text x="141" y="415" text-anchor="middle" font-size="10.2" fill="#737373" class="sans">Active Directory, Group Policy, DNS,</text>
+  <text x="141" y="428" text-anchor="middle" font-size="10.2" fill="#737373" class="sans">DHCP &amp; enterprise server roles.</text>
+
+  <!-- CARD 5: LINUX ADMIN -->
+  <rect x="299.5" y="229.25" width="281" height="214" fill="#060606" stroke="#262626" stroke-width="1.2"/>
+  <g>
+    <g class="term-1">
+      <rect x="387" y="302" width="44" height="26" fill="#0c0c0c" stroke="#737373" stroke-width="1" transform="rotate(-10 409 315)"/>
+      <text x="409" y="318" text-anchor="middle" font-size="8.5" fill="#d4d4d8" class="mono" transform="rotate(-10 409 315)">&gt;_cron</text>
+    </g>
+    <g class="term-2">
+      <rect x="419" y="286" width="46" height="28" fill="#0f0f0f" stroke="#fafafa" stroke-width="1.1" transform="rotate(4 442 300)"/>
+      <text x="442" y="303" text-anchor="middle" font-size="8.5" font-weight="600" fill="#fafafa" class="mono" transform="rotate(4 442 300)">&gt;_sudo</text>
+    </g>
+    <g class="term-3">
+      <rect x="454" y="308" width="40" height="24" fill="#0c0c0c" stroke="#737373" stroke-width="1" transform="rotate(10 474 320)"/>
+      <text x="474" y="323" text-anchor="middle" font-size="8.5" fill="#d4d4d8" class="mono" transform="rotate(10 474 320)">&gt;_ssh</text>
+    </g>
+  </g>
+  <text x="440" y="395" text-anchor="middle" font-size="13.5" font-weight="800" fill="#fafafa" letter-spacing="1.4" class="sans">LINUX ADMIN</text>
+  <text x="440" y="415" text-anchor="middle" font-size="10.2" fill="#737373" class="sans">Ubuntu, Debian, RHEL hardening,</text>
+  <text x="440" y="428" text-anchor="middle" font-size="10.2" fill="#737373" class="sans">systemd services &amp; shell scripting.</text>
+
+  <!-- CARD 6: DATABASE & SQL -->
+  <rect x="598.25" y="229.25" width="281" height="214" fill="#060606" stroke="#262626" stroke-width="1.2"/>
+  <g>
+    <ellipse cx="739" cy="332" rx="34" ry="11" stroke="#525252" stroke-width="1" class="db-3"/>
+    <text x="739" y="335" text-anchor="middle" font-size="7.5" fill="#737373" class="mono db-3">TABLES</text>
+
+    <ellipse cx="739" cy="312" rx="34" ry="11" stroke="#737373" stroke-width="1" class="db-2"/>
+    <text x="739" y="315" text-anchor="middle" font-size="7.5" fill="#a3a3a3" class="mono db-2">INDEX</text>
+
+    <ellipse cx="739" cy="292" rx="34" ry="11" stroke="#e5e5e5" stroke-width="1.15" class="db-1"/>
+    <text x="739" y="295" text-anchor="middle" font-size="8" font-weight="600" fill="#fafafa" class="mono db-1">QUERY</text>
+
+    <line x1="705" y1="292" x2="705" y2="332" stroke="#404040" stroke-width="0.9"/>
+    <line x1="773" y1="292" x2="773" y2="332" stroke="#404040" stroke-width="0.9"/>
+  </g>
+  <text x="739" y="395" text-anchor="middle" font-size="13.5" font-weight="800" fill="#fafafa" letter-spacing="1.4" class="sans">DATABASE &amp; SQL</text>
+  <text x="739" y="415" text-anchor="middle" font-size="10.2" fill="#737373" class="sans">Schema design, optimization &amp;</text>
+  <text x="739" y="428" text-anchor="middle" font-size="10.2" fill="#737373" class="sans">management in MySQL &amp; PostgreSQL.</text>
+</svg>
