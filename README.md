@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="./assets/banner-tech.svg" alt="timoxite" width="100%" />
+  <img src="./assets/banner-gray.svg" alt="timoxite" width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://www.timoxite.bond"><img src="https://img.shields.io/badge/PORTFOLIO-timoxite.bond-090d12?style=flat-square&labelColor=1e293b&color=38bdf8" alt="Portfolio" /></a>
-  <a href="https://oxyra.bond"><img src="https://img.shields.io/badge/DISCORD%20BOT-oxyra.bond-090d12?style=flat-square&labelColor=1e293b&color=38bdf8" alt="Oxyra Bot" /></a>
-  <a href="https://github.com/timoxite"><img src="https://img.shields.io/badge/GITHUB-@timoxite-090d12?style=flat-square&labelColor=1e293b&color=64748b" alt="GitHub" /></a>
+  <a href="https://www.timoxite.bond"><img src="https://img.shields.io/badge/PORTFOLIO-timoxite.bond-16181d?style=flat-square&labelColor=272b33&color=4b5563" alt="Portfolio" /></a>
+  <a href="https://oxyra.bond"><img src="https://img.shields.io/badge/DISCORD%20BOT-oxyra.bond-16181d?style=flat-square&labelColor=272b33&color=4b5563" alt="Oxyra Bot" /></a>
+  <a href="https://github.com/timoxite"><img src="https://img.shields.io/badge/GITHUB-@timoxite-16181d?style=flat-square&labelColor=272b33&color=374151" alt="GitHub" /></a>
 </p>
 
 <br />
