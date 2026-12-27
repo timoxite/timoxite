@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header.svg" alt="timoxite" width="100%" />
+  <img src="./assets/header.svg?v=2" alt="timoxite" width="100%" />
 </p>
 
 Full-stack developer and systems administrator working across web apps, backend APIs, hardware & networking, Windows Server, and Linux environments. Currently working on **[oxyra.bond](https://oxyra.bond)**.
