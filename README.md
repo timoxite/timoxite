@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="./assets/header.svg?v=2" alt="timoxite" width="100%" />
+  <img src="./assets/header.svg?v=3" alt="timoxite" width="100%" />
 </p>
 
-Full-stack developer and systems administrator working across web apps, backend APIs, hardware & networking, Windows Server, and Linux environments. Currently working on **[oxyra.bond](https://oxyra.bond)**.
+Full-stack developer and systems administrator working across web apps, backend APIs, hardware & networking, Windows Server, and Linux environments. Built the Discord bot **[oxyra.bond](https://oxyra.bond)**.
 
 Most of my work lives in private repositories.
 
@@ -21,6 +21,7 @@ networking  Hardware, TCP/IP, DNS, Routing, Firewalls
 ### links
 
 ```text
-web         https://oxyra.bond
+portfolio   https://www.timoxite.bond
+bot         https://oxyra.bond
 github      https://github.com/timoxite
 ```
