@@ -2,7 +2,7 @@
   <img src="./assets/header.svg" alt="timoxite" width="100%" />
 </p>
 
-Full-stack developer and systems administrator working across web apps, backend APIs, hardware & networking, Windows Server, and Linux environments. Currently working on **Oxyra**.
+Full-stack developer and systems administrator working across web apps, backend APIs, hardware & networking, Windows Server, and Linux environments. Currently working on **[oxyra.bond](https://oxyra.bond)**.
 
 Most of my work lives in private repositories.
 
@@ -21,6 +21,6 @@ networking  Hardware, TCP/IP, DNS, Routing, Firewalls
 ### links
 
 ```text
-project     Oxyra
+web         https://oxyra.bond
 github      https://github.com/timoxite
 ```
