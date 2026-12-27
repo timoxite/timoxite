@@ -39,6 +39,17 @@ A couple of public projects you can check out directly.
   <a href="https://www.timoxite.bond"><img src="./assets/card-portfolio-v2.svg" alt="timoxite portfolio" width="49%" /></a>
 </p>
 
+### How I work
+
+- Build software with a focus on speed, stability, and clean maintainable code.
+- Manage and harden both **Linux** and **Windows Server** environments end to end.
+- Troubleshoot hardware, routing, DNS, firewalls, and local network setups.
+- Keep things practical—less hype, more working systems.
+
+### Connect
+
+For more about my work or to get in touch, visit **[timoxite.bond](https://www.timoxite.bond)** or check out **[oxyra.bond](https://oxyra.bond)**.
+
 <br />
 
 <p align="center">
