@@ -17,9 +17,9 @@
   </text>
 
   <text x="28" y="96" font-size="22" font-weight="600" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">timoxite</text>
-  <text x="150" y="96" font-size="13.5" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">— full-stack developer</text>
+  <text x="150" y="96" font-size="13.5" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">— full-stack developer · sysadmin · networking</text>
 
   <text x="28" y="128" font-size="12.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
-    <tspan fill="#6e7681">site:</tspan><tspan fill="#58a6ff"> brickguard.bond</tspan><tspan fill="#30363d">   |   </tspan><tspan fill="#6e7681">status:</tspan><tspan fill="#3fb950"> active</tspan>
+    <tspan fill="#6e7681">project:</tspan><tspan fill="#58a6ff"> oxyra</tspan><tspan fill="#30363d">   |   </tspan><tspan fill="#6e7681">status:</tspan><tspan fill="#3fb950"> active</tspan>
   </text>
 </svg>
