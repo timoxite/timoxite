@@ -37,6 +37,12 @@ Developer working across software, hardware & networking, Windows Server, and Li
   </tr>
 </table>
 
+### Tools I use
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,express,py,fastapi,go,rust,java,cpp,postgres,mongodb,redis,sqlite,cloudflare,docker,linux,windows,bash,git,github,githubactions&perline=12&theme=dark" alt="Tools I use" />
+</p>
+
 ### Selected
 
 - **[oxyra.bond](https://oxyra.bond)** — Discord bot built and maintained end to end
