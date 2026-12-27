@@ -1,16 +1,24 @@
-## Hi there 👋
+<p align="center">
+  <img src="./assets/header.svg" alt="timoxite" width="100%" />
+</p>
 
-<!--
-**timoxite/timoxite** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack developer focused on web applications, backend APIs, automation, and the infrastructure behind them. Currently working on **[brickguard.bond](https://www.brickguard.bond)**.
 
-Here are some ideas to get you started:
+Most of my work lives in private repositories.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### stack
+
+```text
+frontend    TypeScript, JavaScript, React, Next.js
+backend     Node.js, Express, Python, FastAPI
+systems     Go, Rust, Java, C++
+data        PostgreSQL, MongoDB, Redis, SQLite
+infra       Cloudflare, Docker, Linux, GitHub Actions
+```
+
+### links
+
+```text
+web         https://www.brickguard.bond
+github      https://github.com/timoxite
+```
