@@ -37,6 +37,13 @@ Developer working across software, hardware & networking, Windows Server, and Li
   </tr>
 </table>
 
+### What I work on
+
+- **Web & backend services** — APIs, dashboards, auth systems, and database-driven apps
+- **Discord bots & automation** — reliable bots, tooling, and background workflows
+- **Server administration** — deploying, hardening, and maintaining Linux & Windows Server boxes
+- **Hardware & networks** — diagnostics, routing, DNS, firewalls, and local lab setups
+
 ### Tools I use
 
 <p align="left">
@@ -45,5 +52,19 @@ Developer working across software, hardware & networking, Windows Server, and Li
 
 ### Selected
 
-- **[oxyra.bond](https://oxyra.bond)** — Discord bot built and maintained end to end
-- **[timoxite.bond](https://www.timoxite.bond)** — Personal portfolio
+| Project | Description | Link |
+| :--- | :--- | :--- |
+| **Oxyra** | Discord bot built and maintained end to end | [oxyra.bond](https://oxyra.bond) |
+| **Portfolio** | Personal website and overview of my work | [timoxite.bond](https://www.timoxite.bond) |
+
+### Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=timoxite&bg_color=0b0c0e&color=9ca3af&line=6b7280&point=e5e7eb&area=true&area_color=1f2328&hide_border=false&border_color=272b33&custom_title=Contribution%20Graph" alt="timoxite contribution graph" width="100%" />
+</p>
+
+<br />
+
+<p align="center">
+  <sub><a href="https://www.timoxite.bond">timoxite.bond</a> &nbsp;·&nbsp; <a href="https://oxyra.bond">oxyra.bond</a> &nbsp;·&nbsp; <a href="https://github.com/timoxite">github.com/timoxite</a></sub>
+</p>
