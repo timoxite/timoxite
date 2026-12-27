@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner-wire.svg" alt="timoxite" width="100%" />
+  <img src="./assets/banner-wire-v2.svg" alt="timoxite" width="100%" />
 </p>
 
 <p align="center">
