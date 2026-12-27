@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner-gray.svg" alt="timoxite" width="100%" />
+  <img src="./assets/banner-animated.svg" alt="timoxite" width="100%" />
 </p>
 
 <p align="center">
@@ -46,6 +46,10 @@ A couple of public projects you can check out directly.
 </p>
 
 <br />
+
+<p align="center">
+  <img src="./assets/divider-animated.svg" alt="" width="100%" />
+</p>
 
 <p align="center">
   <sub><a href="https://www.timoxite.bond">timoxite.bond</a> &nbsp;·&nbsp; <a href="https://oxyra.bond">oxyra.bond</a> &nbsp;·&nbsp; <a href="https://github.com/timoxite">github.com/timoxite</a></sub>
