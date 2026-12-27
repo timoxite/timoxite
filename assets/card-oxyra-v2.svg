@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="104" viewBox="0 0 432 104" fill="none">
+  <defs>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .pulse { animation: pulse 2.4s ease-in-out infinite; }
+      @keyframes pulse { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
+      .sweep { animation: sweep 5.2s ease-in-out infinite; }
+      @keyframes sweep { 0% { transform: translateX(-120px); opacity: 0; } 20% { opacity: 0.9; } 80% { opacity: 0.9; } 100% { transform: translateX(440px); opacity: 0; } }
+    </style>
+    <linearGradient id="sw1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#d4d4d8" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="430.5" height="102.5" fill="#060606" stroke="#262626" stroke-width="1.2"/>
+  <rect x="0" y="0.5" width="120" height="1.2" fill="url(#sw1)" class="sweep"/>
+  <circle cx="22" cy="28" r="3" fill="#fafafa" class="pulse"/>
+  <text x="34" y="33" font-size="15" font-weight="800" fill="#fafafa" letter-spacing="1.2" class="sans">OXYRA</text>
+  <rect x="328" y="18" width="84" height="20" fill="#0f0f0f" stroke="#404040" stroke-width="1"/>
+  <text x="370" y="31.5" text-anchor="middle" font-size="9" font-weight="600" fill="#a3a3a3" letter-spacing="1" class="mono">DISCORD BOT</text>
+  <text x="20" y="61" font-size="11.5" fill="#737373" class="sans">Discord bot built and maintained end to end.</text>
+  <text x="20" y="84" font-size="11.5" fill="#e5e5e5" class="mono">oxyra.bond ↗</text>
+</svg>
